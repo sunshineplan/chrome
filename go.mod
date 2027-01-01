@@ -3,7 +3,7 @@ module github.com/sunshineplan/chrome
 go 1.27
 
 require (
-	github.com/chromedp/cdproto v0.162.7
+	github.com/chromedp/cdproto v0.162.8
 	github.com/chromedp/chromedp v0.25.0
 )
 
